@@ -1,0 +1,44 @@
+<html>
+<head>
+<title> Light Off Or On</title>
+<style>
+button
+{
+width:100px;
+height:35px;
+font-size:1.3em;
+float:left;
+margin-left:20px;
+margin-right:22px;
+}
+</style>
+<script>
+
+function onOff{
+var bulb=documentgetElementById('myImage');
+
+if(bulb.src.match("/usr/lib/libreoffice/share/gallery/environment/LightBulb-Flourescent-Off.png"));
+{bulb.src="/usr/lib/libreoffice/share/gallery/environment/LightBulb-Flourescent-On.png";}
+}
+function onOn{
+var bulb = document.getElementById("myImage");
+if("bulb.src.match"("/usr/lib/libreoffice/share/gallery/environment/LightBulb-Flourescent-On.png"))
+{bulb.src="/usr/lib/libreoffice/share/gallery/environment/LightBulb-Flourescent-Off.png"}
+}
+function myfunction(){
+document.getElementById("myImage").innerhtml="Kumar the lion";}
+</script>
+</head>
+<body>
+<h1>BY USING THE JAVA SCRIPT I had created This..
+<b>Kumar</b></h1>
+<section>
+<button onclick="onOff()">On</button>
+<button onclick="onOn()">Off</button>
+<button onclick="myfunction" value="lion"> lion</button>
+<hr style="border-width:0">
+<img src="/usr/lib/libreoffice/share/gallery/environment/LightBulb-Flourescent-Off.png" width="20%" height="80%" id="myImage">
+
+</section>
+</body>
+</html>

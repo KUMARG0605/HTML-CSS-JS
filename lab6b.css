@@ -1,0 +1,18 @@
+h1
+	{
+	background-color:#008000;
+	text-align:center;
+	text-shadow:2,2,yellow;
+	letter-spacing:10px;
+	text-decoration:underline;
+	text-transform:uppercase;
+	color:blue;
+	line-height:80px;
+	word-spacing:40px;
+	}
+body
+	{
+	font-family:arial;
+	position:no-repeat;
+	
+	}

@@ -1,0 +1,36 @@
+h3
+	{
+		font-family:Georgia,Garamond,serif;
+		font-size:25px;
+		font-varient:small caps;
+		font-style:oblique;
+	}
+#a
+	{
+	text-align:center;
+	color:green;
+	}
+.a
+	{
+	font-family: Arial,Helvetica,sans-serif;
+	font-size: 20px;
+	font-varient: small-caps;
+	color:red;
+	}
+.div
+	{
+	color:#800000;
+	background-color:white;
+	}
+*
+	{
+	color:blue;
+	}
+p.div
+	{
+	font-family:"lucida console" ,"courierNew", "Monospace";
+	font-size:16px;
+	font-weight:600;
+	background-color:blue;
+	color:white;
+	}

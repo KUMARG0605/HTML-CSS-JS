@@ -1,0 +1,163 @@
+<html>
+<head>
+	<title>
+		Lab_Experiment 04
+	</title>
+	<style>
+	*{
+	font-family:calibri;
+	font-size:11pt;
+	font-weigth:bold;
+	}
+	h1{
+	text-transform:capitalize;
+	color:slateblue;
+	font-variant:small-caps;
+	text-decoration:underline solid red 3px;
+	font-size:25pt;
+	}
+	table
+	{
+	background-color:#EEE8AA;
+	border: 2px solid blueviolet;
+	}
+	td
+	{
+	padding:10px;
+	}
+	#a{padding:0px}
+	
+	</style>
+</head>
+	<body>
+	<table>
+		<caption>
+			<h1>
+				Application Form For Ug/Pg/Phd/Admissions
+			</h1>
+		</caption>
+	<form>
+	<tr>
+		<th> ENTER YOUR NAME</th>
+		<td>
+			<input type="text"maxlength="30" pattern{A-Za-z}> (max 30 Characters A-Z)
+		</td>
+	</tr>
+	<tr>
+ 		<th>EMAIL ID</th>
+ 		<td><input type="email"></td>
+	</tr>
+	<tr>
+		<th>CREATE PASSWORD</th>
+		<td><input type="password" maxlength="30" minlength="8" pattern{A-Za-z1-0-10}>(min 8 & max 30 characters a-z and A-Z)</td>
+	<tr>
+		<th>Date OF BIRTH</th>
+		<td><input type="date"></td>
+	</tr>
+	<tr>
+		<th>MOBILE NUMBER</th>
+		<td><input type="mobile" placeholder="+91"> (10 digit number)</td>
+	</tr>
+	<tr>
+		<th>GENDER</th>
+		 <td> <select>
+			<option value="select your Gender:"> 
+			select your gender </option>
+		</select>
+		</td>
+	</tr>
+	<tr>
+	      <th>Address</th> 
+	      <td><textarea rows="5" cols="35"></textarea>
+	      </td>
+      </tr>
+      <tr>
+		<th>CITY</th>
+		<td><input type="text" maxlength="12">(max 30 charactersa-z and A-Z)</td>
+	</tr>
+	<tr>	
+		<th>PIN CODE </th>
+		<td><input type="text" maxlength="6" pattern{0-9}> (6 digit number)</td>
+	</tr>
+	<tr>
+		<th>STATE</th> 
+		<td><input type="text"> (max 30 characters a-z and A-Z)</td>
+	</tr>
+	<tr>
+		<th>COUNTRY</th>
+		<td><input type="text" placeholder="India"></td>
+	</tr>
+	<tr>
+		<th>HOBBIES </th> 
+		<td> 
+			Drawing <input type="checkbox">
+			Singing <input type="checkbox"value="Singing"> 
+		       Skteching <input type="checkbox" value="Sketching">
+ 		</td>
+ 	</tr>
+ 	<tr>
+ 		<td></td>
+ 		<td> Others <input type="checkbox"> <input type="text" ></td>
+	<tr>
+	<th style="vertical-align:top;">QUALIFICATION</th> 
+	<td> <table id="a">
+		<tr>
+			 <th> Sl.No </th>
+			 <th> Examination</th>
+			 <th> Board</th> 
+			 <th> Percentage</th>
+			 <th> Year of Passing</th> 
+		 </tr>
+		<tr>
+			<th>1</th>
+			<th> class X</th>
+			<td> <input type="text"></td>
+			<td> <input type="text"></td>	
+			<td><input type="month"></td>	 
+		</tr>
+		<tr>
+			<th>2</th>
+			<th> class XII</th>
+			<td> <input type="text"></td>
+			<td> <input type="text"></td>	
+			<td><input type="month"></td>	 
+		</tr>
+		<tr>
+			<th>3</th>
+			<th> Graduation</th>
+			<td> <input type="text"></td>
+			<td> <input type="text"></td>	
+			<td><input type="month"></td>	 
+		</tr>
+		<tr>
+			<th>4</th>
+			<th>Masters</th>
+			<td> <input type="text" maxlength="10"></td>
+			<td> <input type="text" maxlength="2"></td>	
+			<td><input type="month"></td>	
+		</tr>
+		<tr>
+              		<td> </td> 
+              		<td> </td> 
+      			<th align="center">(10 char max)</th>
+              		<th align="center"> (upto 2 decimal)</th>
+	 	</tr>			
+			</table>	
+		</td>
+		<tr>
+			<th>COURSES APPLIED FOR</th> 
+			<td> B.sc/BCA <input type="radio" name="courses"> 
+		BA/BCom<input type="radio" name="courses"> 			B.Tech <input type="radio" name="courses"> 
+		MA/MCom<input type="radio" name="courses"> 
+		M.Sc   <input type="radio" name="courses">
+		MS/M.Tech<input type="radio" name="courses">
+		phd<input type="radio" name="courses"></td>
+	<tr>
+		<th>UPLOAD CERTIFICATES</th>
+		<td><input type="file"></td>
+	</tr>
+	<tr>
+	    	<td colspan="2" align="center"><input type="submit" value="submit">
+	</form>
+</body>
+</html>
